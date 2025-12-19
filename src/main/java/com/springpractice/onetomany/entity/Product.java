@@ -17,4 +17,14 @@ public class Product {
     public Product() {
     }
     public Product(Long id, String name, double price) {}
+
+    public Long getId() {
+        return id;
+    }
+    public String getName() {
+        return name;
+    }
+    public double getPrice() {
+        return price;
+    }
 }

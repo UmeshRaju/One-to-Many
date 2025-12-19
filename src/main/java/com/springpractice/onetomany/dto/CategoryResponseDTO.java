@@ -12,4 +12,18 @@ public class CategoryResponseDTO {
         this.name = name;
         this.products = products;
     }
+
+    public CategoryResponseDTO() {}
+
+    public Long getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public List<ProductDTO> getProducts() {
+        return  products;
+    }
 }
